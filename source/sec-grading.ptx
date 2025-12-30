@@ -11,25 +11,84 @@
 	<subsection>
 		<title>Graded Assignments</title>
 		<p>
-            <ul>
+            <dl>
                 <li>
+                    <title>Student Info Assignment</title>
                     <p>
+                        A small amount of credit will be given for completing the Student Info
+                        Assignment in the first week of class.
                     </p>
                 </li>
-            </ul>
+                <li>
+                    <title>Attendance</title>
+                    <p>
+                        Each day of class you will receive a grade based on arriving on time, 
+                        having all of your required course materials and notes completed, engaging 
+                        and participating during the lab time, and staying until the end of class.
+                    </p>
+                    <paragraphs>
+                    <title>Lab Work</title>
+                    <p>
+                        Each day after a lecture covering the material, you will complete an activity
+                        in Amplify. These labs will be submitted to me online. If you miss a day of
+                        class, we may arrange partial credit for completing the lab in Amplify on 
+                        your own.
+                    </p>
+                    </paragraphs>
+                </li>
+                <li>
+                    <title>Homework</title>
+                    <p>
+                        Homework will be assigned on MyOpenMath. Generally, one or two assessments
+                        will be assigned each week, corresponding to a class lesson.
+                    </p>
+                    <p>
+                        The questions are set up to give you as many chances as you need to get the 
+                        right answer. Many questions have supportive videos or explanations to help
+                        you through the problem, or another one like it. You can keep trying until
+                        you get all of the answers right.
+                    </p>
+                </li>
+                <li>
+                    <title>Quizzes</title>
+                    <p>
+                        Most weeks will have a corresponding quiz in MyOpenMath. For quizzes, you 
+                        will submit written work either through MyOpenMath or on paper.
+                    </p>
+                </li>
+                <li>
+                    <title>Exams</title>
+                    <p>
+                        There will be two exams.
+                    </p>
+                    <p>
+                        The midterm exam will be on February 9 during our normal class time.
+                        The final exam will be on March 16 during our normal class time. 
+                    </p>
+                </li>
+            </dl>
 		</p>
 	</subsection>
-
+    
 	<subsection>
         <title>Late Work and Make-Up Policy</title>
 		<p>
-            <ul>
-                <li>
-                    <p>
-                    </p>
-                </li>
-            </ul>
+            Students are expected to complete all assignments on pace with the course. However, I 
+            understand that external things get in the way. On MyOpenMath, students are given six
+            "latepasses" which they may use to apply extensions to their work.
 		</p>
+		<p>
+            <em>All homework assignments must be completed before the final exam, regardless of late
+                passes.</em>
+		</p>
+        <p>
+            For assignments without late passes, I will consider giving up to 1 week extension 
+            when requested <em>before</em> the original due date of the assignment.
+        </p>
+        <p>
+            If you must miss an exam, you must arrange a make up exam with me before the day of the
+            exam.
+        </p>
 	</subsection>
     
 	<subsection>
@@ -49,14 +108,48 @@
                     <cell>Points Each</cell>
                     <cell>Total</cell>
                 </row>
-                <!--
                 <row>
-                    <cell>enter assignment type here</cell>
-                    <cell>enter number of assignments of that type here</cell>
-                    <cell>enter points each here</cell>
-                    <cell>enter total points here</cell>
+                    <cell>Student Info</cell>
+                    <cell>1</cell>
+                    <cell>15</cell>
+                    <cell>15</cell>
                 </row>
-                -->
+                <row>
+                    <cell>Attendance</cell>
+                    <cell>17</cell>
+                    <cell>5</cell>
+                    <cell>85</cell>
+                </row>
+                <row>
+                    <cell>Homework</cell>
+                    <cell>16</cell>
+                    <cell>(total from M.O.M)</cell>
+                    <cell>100</cell>
+                </row>
+                <row>
+                    <cell>Quizzes</cell>
+                    <cell>8</cell>
+                    <cell>10</cell>
+                    <cell>80</cell>
+                </row>
+                <row>
+                    <cell>Midterm</cell>
+                    <cell>1</cell>
+                    <cell>100</cell>
+                    <cell>100</cell>
+                </row>
+                <row>
+                    <cell>Final</cell>
+                    <cell>1</cell>
+                    <cell>120</cell>
+                    <cell>120</cell>
+                </row>
+                <row>
+                    <cell>Total</cell>
+                    <cell></cell>
+                    <cell></cell>
+                    <cell>500</cell>
+                </row>
             </tabular>
             <tabular>
                 <col/>
@@ -69,28 +162,28 @@
                 </row>
                 <row>
                     <cell>A</cell>
-                    <cell></cell>
+                    <cell>450-500</cell>
                     <cell>90-100%</cell>
                 </row>
                 <row>
                     <cell>B</cell>
-                    <cell></cell>
+                    <cell>400-449</cell>
                     <cell>80-89%</cell>
                 </row>
                 <row>
                     <cell>C</cell>
-                    <cell></cell>
+                    <cell>350-399</cell>
                     <cell>70-79%</cell>
                 </row>
                 <row>
                     <cell>D</cell>
-                    <cell></cell>
+                    <cell>300-349</cell>
                     <cell>60-69%</cell>
                 </row>
                 <row>
                     <cell>F</cell>
-                    <cell></cell>
-                    <cell>\lt 59%</cell>
+                    <cell>&lt; 300</cell>
+                    <cell>&lt; 59%</cell>
                 </row>
             </tabular>
 		</p>

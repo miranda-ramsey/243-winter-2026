@@ -6,58 +6,76 @@
 	<subsection>
 		<title>Textbooks</title>
 		<p>
-            What textbooks are required
+            This class will rely heavily on non-textbook materials. However, the work we do will
+            reference the book <url href="https://www.openintro.org/book/ahss/">Advanced High
+            School Statistics</url>. This is a free textbook you can access online. You may 
+            purchase a paper copy for a small price, if you want.
 		</p>
 	</subsection>
-
+    <!--
 	<subsection>
 		<title>Supplies</title>
 		<p>
-            What supplies are required
+            In this class, you will need:
+            <ul>
+                <li>
+                    <p>
+                        Pencils with erasers
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Note paper of your choice
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <url href="https://bookstore.pcc.edu/store4/MerchDetail?MerchID=1621016">Engineering paper</url> for completing your homework write-ups
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Ruler, straightedge, or protractor for drawing neat graphs. The bookstore has a bunch of nice options.
+                    </p>
+                </li>
+            </ul>
 		</p>
 	</subsection>
+    -->
 
 	<subsection>
         <title>Software/Hardware/Equipment</title>
 		<p>
-            What software etc are required
+            We will be using a number of free software options in this class. To access these outside
+            of our classroom, you will need to have access to a personal computer with a recommended
+            browser installed. We will be accessing the following:
+            <ul>
+                <li>
+                    <p>
+                        <url href="https://online.pcc.edu/">D2L Brightspace</url>, our primary learning platform with PCC,
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <url href="https://www.desmos.com/">Desmos</url>, a free online graphing calculator,
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <url href="https://www.myopenmath.com/">MyOpenMath</url>, where you will complete weekly homework assignments and quizzes, and
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <url href="http://classroom.amplify.com/">Amplify Classroom</url>, where we will complete lab activities.
+                    </p>
+                </li>
+            </ul>
 		</p>
         <p>
                 Please visit the technology support section of <url href="https://online.pcc.edu/shared/dl_template_8/student-resources/Student_Support_Resources.html">Student Support Resources</url>
                 for a complete list of apps and tools for PCC students.
         </p>
-	</subsection>
-
-	<subsection>
-		<title>Technical Expecations</title>
-		<p>
-            The technical requirements for the course include:
-            <ul>
-                <li>
-                    <p>
-                        <url href="https://www.pcc.edu/online/students/preview/your-computer/">
-                                Technology Requirements for taking an online course at PCC</url>
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        <url href="https://www.pcc.edu/help-desk/student/web-browsers/">
-                                A recommended Internet browser installed</url>
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        <url href="https://www.pcc.edu/help-desk/student/desire2learn/using-google-drive-integration-in-d2l/">
-                                Ability to use Google Drive and Google Docs</url>
-                    </p>
-                </li>
-                <li>
-                    <p>
-                        Webcam and/or microphone for meetings and online appointments
-                    </p>
-                </li>
-            </ul>
-		</p>
 	</subsection>
 
     <subsection>

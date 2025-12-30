@@ -1,30 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-calendar" xmlns:xi="http://www.w3.org/2001/XInclude">
-	<title>Schedule</title>
-	<introduction>
-		<p>
-            This schedule is a tentative outline and may change to meet the needs of the class.
-		</p>
-	</introduction>
-
-	<subsection>
-		<title>Weekly Structure</title>
-		<p>
-            Write about the weekly structure students can expect here.
-            <ul>
-                <li>
-                    <p>
-                    </p>
-                </li>
-            </ul>
-		</p>
-	</subsection>
-
-	<subsection>
-		<title>Calendar</title>
-		<table>
-			<title>Course Calendar</title>
+	<title>Calendar</title>
+	<p>
+        This schedule is a tentative outline and may change to meet the needs of the class.
+	</p>
+	<table>
+		<title>Course Calendar</title>
 		<tabular top="major" valign="top" left="major" bottom="minor">
 			<col/>
 			<col/>
@@ -32,74 +14,208 @@
 			<col right="major"/>
 			<row header="yes" bottom="medium">
 				<cell>Week</cell>
-                <cell>Monday<!--Tuesday--></cell>
-                <cell>Wednesday<!--Thursday--></cell>
+                <cell>Monday</cell>
+                <cell>Wednesday</cell>
 				<cell>Assignments</cell>
 			</row>
-            <!--
+
 			<row>
+                <cell>1</cell>
                 <cell>
-                    <line></line>
+                    <line>January 5</line>
+                    <line>Introduction</line>
+                    <line>Stats and Inference</line>
                 </cell>
                 <cell>
-                    <line>date</line>
-                    <line></line>
+                    <line>January 7</line>
+                    <line>Data Collection</line>
                 </cell>
                 <cell>
-                    <line>date</line>
-                    <line></line>
+                    <line>Student Introduction</line>
+                    <line>MyOpenMath Orientation</line>
+                    <line>Homework 1a</line>
+                    <line>Homework 1b</line>
+                    <line>Module 1 Quiz</line>
                 </cell>
-                <cell>
-                    <line></line>
-                </cell>
-
 			</row>
-            -->
+
+			<row>
+                <cell>2</cell>
+                <cell>
+                    <line>January 12</line>
+                    <line>Numerical Data</line>
+                </cell>
+                <cell>
+                    <line>January 14</line>
+                    <line>Boxplots</line>
+                    <line>Outliers</line>
+                    <line>Z-scores</line>
+                </cell>
+                <cell>
+                    <line>Homework 2a</line>
+                    <line>Homework 2b</line>
+                    <line>Module 2 Quiz</line>
+                </cell>
+			</row>
+
+			<row>
+                <cell>3</cell>
+                <cell>
+                    <line>January 19</line>
+                    <line>No Class</line>
+                    <line>Dr. MLK Jr. Day</line>
+                </cell>
+                <cell>
+                    <line>January 21</line>
+                    <line>Categorical Variables</line>
+                    <line>Contingency Tables</line>
+                    <line>Independence</line>
+                </cell>
+                <cell>
+                    <line>Homework 3a</line>
+                </cell>
+			</row>
+
+			<row>
+                <cell>4</cell>
+                <cell>
+                    <line>January 26</line>
+                    <line>Sampling Distributions</line>
+                    <line>(of a mean)</line>
+                </cell>
+                <cell>
+                    <line>January 28</line>
+                    <line>Sampling Distributions</line>
+                    <line>(of a proportion)</line>
+                </cell>
+                <cell>
+                    <line>Homework 3b</line>
+                    <line>Module 3 Quiz</line>
+                </cell>
+			</row>
+
+			<row>
+                <cell>5</cell>
+                <cell>
+                    <line>February 2</line>
+                    <line>Confidence Intervals</line>
+                </cell>
+                <cell>
+                    <line>February 4</line>
+                    <line>Bootstrapping</line>
+                    <line>Midterm Review</line>
+                </cell>
+                <cell>
+                    <line>Homework 4a</line>
+                    <line>Homework 4b</line>
+                    <line>Module 4 Quiz</line>
+                    <line>Midterm Review</line>
+                </cell>
+			</row>
+
+			<row>
+                <cell>6</cell>
+                <cell>
+                    <line>February 9</line>
+                    <line>Midterm</line>
+                </cell>
+                <cell>
+                    <line>February 11</line>
+                    <line>Hypothesis Tests</line>
+                    <line>(1 mean, 1 proportion)</line>
+                </cell>
+                <cell>
+                    <line>Homework 6a</line>
+                </cell>
+			</row>
+
+			<row>
+                <cell>7</cell>
+                <cell>
+                    <line>February 16</line>
+                    <line>Hypothesis Tests</line>
+                    <line>(2 means, 2 proportions)</line>
+                </cell>
+                <cell>
+                    <line>February 18</line>
+                    <line>Hypothesis Tests</line>
+                    <line>Additional Practice</line>
+                </cell>
+                <cell>
+                    <line>Homework 6b</line>
+                    <line>Module 6 Quiz</line>
+                    <line>Homework 7a</line>
+                </cell>
+			</row>
+
+			<row>
+                <cell>8</cell>
+                <cell>
+                    <line>February 23</line>
+                    <line>The Normal Model</line>
+                </cell>
+                <cell>
+                    <line>February 25</line>
+                    <line>Central Limit Theorem</line>
+                </cell>
+                <cell>
+                    <line>Homework 7b</line>
+                    <line>Module 7 Quiz</line>
+                    <line>Homework 8a</line>
+                </cell>
+			</row>
+
+			<row>
+                <cell>9</cell>
+                <cell>
+                    <line>March 2</line>
+                    <line>Confidence Intervals</line>
+                    <line>(With the Normal Dist.)</line>
+                </cell>
+                <cell>
+                    <line>March 4</line>
+                    <line>Hypothesis Tests</line>
+                    <line>(With the Normal Dist.)</line>
+                </cell>
+                <cell>
+                    <line>Homework 8b</line>
+                    <line>Module 8 Quiz</line>
+                    <line>Homework 9a</line>
+                </cell>
+			</row>
+
 			<row bottom="major">
+                <cell>10</cell>
                 <cell>
-                    <line></line>
+                    <line>March 9</line>
+                    <line>Scatterplots</line>
+                    <line>Residuals</line>
+                    <line>Correlation</line>
                 </cell>
                 <cell>
-                    <line>date</line>
-                    <line></line>
+                    <line>March 11</line>
+                    <line>Final Review</line>
                 </cell>
                 <cell>
-                    <line>date</line>
-                    <line></line>
+                    <line>Homework 9b</line>
+                    <line>Module 9 Quiz</line>
+                    <line>Final Review</line>
+                </cell>
+			</row>
+
+			<row bottom="major">
+                <cell>Finals</cell>
+                <cell>
+                    <line>March 16</line>
+                    <line>Final Exam</line>
                 </cell>
                 <cell>
-                    <line></line>
+                    <line>March 18</line>
+                    <line>No Class</line>
                 </cell>
+                <cell>-</cell>
 
 			</row>
 		</tabular>
 	</table>
-		<table>
-			<title>Office Hours</title>
-		<tabular top="major" valign="top" left="major" bottom="minor">
-			<col/>
-			<col/>
-			<col right="major"/>
-            <row header="yes">
-                <cell>Day</cell>
-				<cell>Time</cell>
-				<cell>Place</cell>
-			</row>
-            <!--
-            <row>
-                <cell>Day</cell>
-				<cell>Time</cell>
-				<cell>Place</cell>
-            </row>
-            -->
-			<row bottom="major">
-                <cell>Day</cell>
-				<cell>Time</cell>
-				<cell>Place</cell>
-            </row>
-		</tabular>
-	</table>
-
-		</subsection>
-
-	</section>
+</section>

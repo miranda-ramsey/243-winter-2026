@@ -4,55 +4,55 @@
 	<title>Course Information</title>
 	<introduction>
 		<p>
-			<dl>
-				<li>
-					<title>Course Title</title>
+            <dl>
+                <li>
+					<title>Title</title>
 					<p>
-						Insert Course Title Here
+                        Elementary Statistics I
 					</p>
-				</li>
-				<li>
-					<title>Course Number</title>
-					<p>
-						MTHXX
-					</p>
-				</li>
-				<li>
+                </li>
+                <li>
+					<title>Number</title>
+                    <p>
+                        STAT 243Z
+                    </p>
+                </li>
+                <li>
 					<title>CRN</title>
-					<p>
-						00000
-					</p>
-				</li>
-				<li>
+                    <p>
+                        13446
+                    </p>
+                </li>
+                <li>
 					<title>Credits</title>
-					<p>
-						0
-					</p>
-				</li>
-				<li>
-					<title>Term and Year</title>
-					<p>
+                    <p>
+						4
+                    </p>
+                </li>
+                <li>
+					<title>Term</title>
+                    <p>
 						Winter 2026
-					</p>
-				</li>
-				<li>
+                    </p>
+                </li>
+                <li>
 					<title>Prerequisites</title>
-					<p>
-						MTH YY and ...
-					</p>
-				</li>
-				<li>
-					<title>Class Meetings and Times</title>
-					<p>
-						Mondays and Wednesdays 9:00AM - 11:50AM
-					</p>
-				</li>
-				<li>
-					<title>Modality/Location</title>
-					<p>
-						In Person, SCOM 314, Southeast Campus
-					</p>
-				</li>
+                    <p>
+                        MTH 95 or MTH 98 or higher, and (WR 115 and RD 115) or IRW 115 or equivalent placement.
+                    </p>
+                </li>
+                <li>
+					<title>Times</title>
+                    <p>
+						Mondays and Wednesdays, 9:00AM - 11:50AM
+                    </p>
+                </li>
+                <li>
+					<title>Location</title>
+                    <p>
+						In Person, TABOR 142, Southeast Campus
+                    </p>
+                </li>
 			</dl>
 		</p>
 	</introduction>
@@ -61,20 +61,40 @@
 		<title>Course Description</title>
         <introduction>
 			<p>
-				Type your course description here. Course descriptions can be found at 
-				<url href="https://www.pcc.edu/ccog/"/>
+                A first course in statistics focusing on the interpretation and communication of 
+                statistical concepts. Introduces exploratory data analysis, descriptive statistics,
+                sampling methods and distributions, point and interval estimates, hypothesis tests 
+                for means and proportions, and elements of probability and correlation. Technology 
+                will be used when appropriate. This course is part of Oregon Common Course 
+                Numbering. MTH 243, STAT 243, and STAT 243Z are equivalent at PCC. The PCC 
+                Mathematics Department recommends that students take MTH courses in consecutive 
+                terms. Audit available.
+                <url href="https://www.pcc.edu/ccog/">Read the Course Content and Outcomes Guide here</url>.
 			</p>
         </introduction>
 		<subsubsection>
 			<title>Learning Outcomes</title>
 			<p>
-				In this class, you will learn...
+                Upon successful completion of this course, students should be able to:
 				<ol>
 					<li>
-						Outcome 1
+                        Critically read, interpret, report, and communicate the results of a 
+                        statistical study along with evaluating assumptions, potential for bias,
+                        scope, and limitations of statistical inference.
 					</li>
 					<li>
-						Outcome 2
+                        Produce and interpret summaries of numerical and categorical data as well 
+                        as appropriate graphical and/or tabular representations.
+					</li>
+					<li>
+                        Use the distribution of sample statistics to quantify uncertainty and apply
+                        the basic concepts of probability into statistical arguments.
+					</li>
+					<li>
+                        Identify, conduct, and interpret appropriate parametric hypothesis tests.
+					</li>
+					<li>
+                        Assess relationships in quantitative bivariate data.
 					</li>
 				</ol>
 			</p>
